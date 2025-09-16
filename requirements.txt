@@ -1,0 +1,64 @@
+# Core dependencies
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+nltk>=3.8
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+numpy>=1.24.0
+
+# Machine Learning & AI
+tensorflow>=2.13.0
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+spacy>=3.6.0
+
+# Computer Vision
+opencv-python>=4.8.0
+face-recognition>=1.3.0
+deepface>=0.0.79
+mediapipe>=0.10.0
+Pillow>=10.0.0
+
+# Audio & Voice
+pyaudio>=0.2.11
+
+# Web & Search
+googlesearch-python>=1.2.3
+wikipedia>=1.4.0
+yfinance>=0.2.18
+feedparser>=6.0.10
+
+# GUI
+PyQt5>=5.15.9
+
+# Database & Storage
+redis>=4.6.0
+chromadb>=0.4.0
+neo4j>=5.10.0
+
+# Utilities
+psutil>=5.9.0
+pygetwindow>=0.0.9
+fuzzywuzzy>=0.18.0
+python-Levenshtein>=0.21.0
+schedule>=1.2.0
+dateparser>=1.1.8
+pyautogui>=0.9.54
+paho-mqtt>=1.6.1
+
+# Development
+pytest>=7.4.0
+black>=23.7.0
+flake8>=6.0.0
+
+# Optional dependencies (comment out if not needed)
+# gym>=0.29.0
+# selenium>=4.11.0
+# webdriver-manager>=4.0.0
+# cryptography>=41.0.0
+
+# Note: Some packages may require system-level dependencies
+# For face-recognition: cmake, dlib
+# For pyaudio: portaudio development headers
+# For opencv: may require additional system libraries
