@@ -9,6 +9,11 @@ import logging
 import argparse
 from typing import Optional
 
+# Setup clean environment first
+os.environ['TF_ENABLE_ONEDNN_OPTS'] = '0'
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
+os.environ['PYTHONWARNINGS'] = 'ignore::UserWarning'
+
 # Add src directory to Python path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
@@ -109,9 +114,7 @@ def run_interactive_mode(ai_core: AICore, real_time_mode: bool = True):
         print("Speak naturally - I'll respond as soon as I understand you!")
         print("Press Ctrl+C to stop\n")
         
-        # Show initial system status
-        print(ai_core.get_performance_summary())
-        print("\n" + "="*50 + "\n")
+        print("⚡ Initializing real-time systems...")
     else:
         print("\n🎤 Starting legacy interactive mode...")
         print("Say 'jarvis' to wake me up, or type your commands if voice is not available.")

@@ -1,0 +1,23 @@
+{
+  "2a9094b5503167f68263a5f9afb13fb5": {
+    "provider": "google",
+    "key": "QUl6YVN5QjByVkc3bjQzazlfd0FiWG1COVpUNFBWZVYySlpPTzhj",
+    "name": "Gemini",
+    "priority": 5,
+    "status": "active",
+    "last_used": null,
+    "last_checked": "2025-09-18T21:48:34.479518",
+    "usage_count": 0,
+    "success_rate": 1.0,
+    "response_time": 0.9849374294281006,
+    "daily_usage": 0,
+    "monthly_usage": 0,
+    "rate_limit_reset": null,
+    "error_count": 0,
+    "max_requests_per_minute": 60,
+    "max_requests_per_day": 1000,
+    "custom_endpoint": null,
+    "model_access": [],
+    "metadata": {}
+  }
+}
