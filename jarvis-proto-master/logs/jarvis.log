@@ -1,0 +1,99 @@
+2025-09-17 22:18:16,902 - root - INFO - Initializing Jarvis AI Core...
+2025-09-17 22:18:16,902 - root - INFO - Initializing Jarvis AI Core with real-time processing...
+2025-09-17 22:18:16,903 - root - INFO - Real-time event processor initialized
+2025-09-17 22:18:18,336 - root - INFO - Microphone initialized and calibrated for ambient noise
+2025-09-17 22:18:18,581 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\loq\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-09-17 22:18:18,582 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\loq\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-09-17 22:18:18,712 - root - INFO - TTS initialized with voice: Microsoft Zira Desktop - English (United States)
+2025-09-17 22:18:18,733 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-17 22:18:18,827 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-17 22:18:18,827 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-17 22:18:26,146 - root - INFO - Persistent Knowledge Base initialized with ChromaDB
+2025-09-17 22:18:30,172 - root - INFO - Face detection enabled with DeepFace (advanced AI)
+2025-09-17 22:18:30,980 - root - INFO - Image processor initialized with MobileNetV2
+2025-09-17 22:18:30,980 - root - INFO - Plugin Manager initialized
+2025-09-17 22:18:30,981 - root - INFO - Plugin 'web_search' registered successfully
+2025-09-17 22:18:30,981 - root - INFO - Plugin 'wikipedia' registered successfully
+2025-09-17 22:18:30,981 - root - INFO - Core plugins registered
+2025-09-17 22:18:30,981 - root - INFO - Jarvis AI Core initialized successfully with real-time processing
+2025-09-17 22:18:31,244 - root - INFO - Cleaning up VoiceController resources...
+2025-09-17 22:18:31,245 - root - INFO - VoiceController cleanup completed
+2025-09-17 22:19:10,391 - root - INFO - Initializing Jarvis AI Core...
+2025-09-17 22:19:10,391 - root - INFO - Initializing Jarvis AI Core with real-time processing...
+2025-09-17 22:19:10,391 - root - INFO - Real-time event processor initialized
+2025-09-17 22:19:11,828 - root - INFO - Microphone initialized and calibrated for ambient noise
+2025-09-17 22:19:12,081 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\loq\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-09-17 22:19:12,082 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\loq\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-09-17 22:19:12,194 - root - INFO - TTS initialized with voice: Microsoft Zira Desktop - English (United States)
+2025-09-17 22:19:12,211 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-17 22:19:12,304 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-17 22:19:12,305 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-17 22:19:19,227 - root - INFO - Persistent Knowledge Base initialized with ChromaDB
+2025-09-17 22:19:23,277 - root - INFO - Face detection enabled with DeepFace (advanced AI)
+2025-09-17 22:19:24,100 - root - INFO - Image processor initialized with MobileNetV2
+2025-09-17 22:19:24,100 - root - INFO - Plugin Manager initialized
+2025-09-17 22:19:24,101 - root - INFO - Plugin 'web_search' registered successfully
+2025-09-17 22:19:24,101 - root - INFO - Plugin 'wikipedia' registered successfully
+2025-09-17 22:19:24,101 - root - INFO - Core plugins registered
+2025-09-17 22:19:24,101 - root - INFO - Jarvis AI Core initialized successfully with real-time processing
+2025-09-17 22:19:24,101 - root - INFO - Processing query (sync): wiki machine learning
+2025-09-17 22:19:24,102 - root - INFO - Executing plugin 'wikipedia' with data type: <class 'str'>
+2025-09-17 22:19:24,102 - root - INFO - Wikipedia search for: machine learning
+2025-09-17 22:19:28,357 - root - INFO - Plugin 'wikipedia' executed successfully
+2025-09-17 22:19:28,436 - root - INFO - Memory stored: 'wiki machine learning...'
+2025-09-17 22:19:28,437 - root - WARNING - High latency response: 4.34s
+2025-09-17 22:19:29,315 - root - INFO - Cleaning up VoiceController resources...
+2025-09-17 22:19:29,316 - root - INFO - VoiceController cleanup completed
+2025-09-17 22:24:16,294 - root - INFO - Initializing Jarvis AI Core...
+2025-09-17 22:24:16,294 - root - INFO - Initializing Jarvis AI Core with real-time processing...
+2025-09-17 22:24:16,295 - root - INFO - Real-time event processor initialized
+2025-09-17 22:24:17,737 - root - INFO - Microphone initialized and calibrated for ambient noise
+2025-09-17 22:24:18,203 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\loq\\AppData\\Roaming\\Python\\Python313\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-09-17 22:24:18,204 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\loq\AppData\Roaming\Python\Python313\site-packages\comtypes\gen'
+2025-09-17 22:24:18,315 - root - INFO - TTS initialized with voice: Microsoft Zira Desktop - English (United States)
+2025-09-17 22:24:18,332 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-17 22:24:18,427 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-17 22:24:18,427 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-17 22:24:25,100 - root - INFO - Persistent Knowledge Base initialized with ChromaDB
+2025-09-17 22:24:29,147 - root - INFO - Face detection enabled with DeepFace (advanced AI)
+2025-09-17 22:24:29,921 - root - INFO - Image processor initialized with MobileNetV2
+2025-09-17 22:24:29,921 - root - INFO - Plugin Manager initialized
+2025-09-17 22:24:29,922 - root - INFO - Plugin 'web_search' registered successfully
+2025-09-17 22:24:29,922 - root - INFO - Plugin 'wikipedia' registered successfully
+2025-09-17 22:24:29,922 - root - INFO - Core plugins registered
+2025-09-17 22:24:29,922 - root - INFO - Jarvis AI Core initialized successfully with real-time processing
+2025-09-17 22:24:29,923 - root - INFO - Starting real-time interactive mode...
+2025-09-17 22:24:29,923 - root - INFO - Starting real-time mode...
+2025-09-17 22:24:29,924 - root - INFO - Task processing loop started
+2025-09-17 22:24:29,924 - root - INFO - Response handling loop started
+2025-09-17 22:24:29,924 - root - INFO - Real-time event processor started
+2025-09-17 22:24:29,925 - root - INFO - Audio capture loop started
+2025-09-17 22:24:29,925 - root - INFO - Audio processing loop started
+2025-09-17 22:24:29,925 - root - INFO - Continuous listening started
+2025-09-17 22:24:29,926 - root - INFO - Real-time mode started successfully
+2025-09-17 22:24:31,270 - root - INFO - Audio capture calibrated for ambient noise
+2025-09-17 22:24:34,626 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:36,630 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:38,643 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:40,646 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:42,766 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:50,931 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:53,752 - root - WARNING - Audio processing error: 
+2025-09-17 22:24:56,293 - root - WARNING - Audio processing error: 
+2025-09-17 22:25:00,283 - root - WARNING - Audio processing error: 
+2025-09-17 22:25:03,800 - root - WARNING - Audio processing error: 
+2025-09-17 22:25:07,642 - root - INFO - Interrupted by user
+2025-09-17 22:25:07,643 - root - INFO - Stopping real-time mode...
+2025-09-17 22:25:07,643 - root - INFO - Stopping continuous listening...
+2025-09-17 22:25:07,843 - root - INFO - Audio processing loop ended
+2025-09-17 22:25:08,645 - root - INFO - Audio capture loop ended
+2025-09-17 22:25:08,646 - root - INFO - Continuous listening stopped
+2025-09-17 22:25:08,646 - root - INFO - Stopping real-time event processor...
+2025-09-17 22:25:08,891 - root - INFO - Task processing loop ended
+2025-09-17 22:25:08,891 - root - INFO - Response handling loop ended
+2025-09-17 22:25:08,893 - root - INFO - Real-time event processor stopped
+2025-09-17 22:25:08,893 - root - INFO - Real-time mode stopped
+2025-09-17 22:25:08,893 - root - INFO - AI system stopping...
+2025-09-17 22:25:08,893 - root - INFO - Stopping real-time mode...
+2025-09-17 22:25:08,893 - root - INFO - Real-time mode stopped
+2025-09-17 22:25:08,894 - root - INFO - Cleaning up VoiceController resources...
