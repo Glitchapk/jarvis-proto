@@ -1,0 +1,32 @@
+# Python 3.13 compatible requirements with NumPy 2.x
+numpy>=2.0.0
+opencv-python>=4.10.0
+scipy>=1.13.0
+pillow>=10.0.0
+scikit-image>=0.22.0
+
+# GUI frameworks
+PyQt5>=5.15.0
+flask>=2.3.0
+flask-socketio>=5.3.0
+werkzeug>=2.3.0
+
+# TensorFlow for Python 3.13 (when available)
+# tensorflow>=2.17.0  # Uncomment when TF supports Python 3.13
+
+# PyTorch (has Python 3.13 support)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Audio processing
+pyaudio>=0.2.11
+pyttsx3>=2.90
+
+# Utilities
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0

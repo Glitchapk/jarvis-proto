@@ -1,64 +1,89 @@
 # Core dependencies
-SpeechRecognition>=3.10.0
-pyttsx3>=2.90
-nltk>=3.8
-requests>=2.31.0
-beautifulsoup4>=4.12.0
-numpy>=1.24.0
+SpeechRecognition==3.10.4
+pyttsx3==2.90
+nltk==3.8.1
+requests==2.31.0
+beautifulsoup4==4.12.3
+numpy==1.26.4
 
 # Machine Learning & AI
-tensorflow>=2.13.0
-torch>=2.0.0
-transformers>=4.30.0
-sentence-transformers>=2.2.0
-spacy>=3.6.0
+tensorflow==2.15.0
+tensorflow-gpu==2.15.0
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.36.2
+sentence-transformers==2.2.2
+spacy==3.7.2
+scikit-learn==1.4.0
 
 # Computer Vision
-opencv-python>=4.8.0
-face-recognition>=1.3.0
-deepface>=0.0.79
-mediapipe>=0.10.0
-Pillow>=10.0.0
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80
+face-recognition==1.3.0
+deepface==0.0.89
+mediapipe==0.10.9
+Pillow==10.2.0
+dlib==19.24.2
+imutils==0.5.4
 
 # Audio & Voice
-pyaudio>=0.2.11
+pyaudio==0.2.14
+soundfile==0.12.1
+librosa==0.10.1
 
 # Web & Search
-googlesearch-python>=1.2.3
-wikipedia>=1.4.0
-yfinance>=0.2.18
-feedparser>=6.0.10
+googlesearch-python==1.2.4
+wikipedia==1.4.0
+yfinance==0.2.28
+feedparser==6.0.11
+selenium==4.17.2
+webdriver-manager==4.0.1
 
 # GUI
-PyQt5>=5.15.9
+PyQt5==5.15.10
+PyQt5-Qt5==5.15.2
+PyQt5-sip==12.13.0
 
 # Database & Storage
-redis>=4.6.0
-chromadb>=0.4.0
-neo4j>=5.10.0
+redis==5.0.1
+chromadb==0.4.22
+neo4j==5.16.0
 
 # Utilities
-psutil>=5.9.0
-pygetwindow>=0.0.9
-fuzzywuzzy>=0.18.0
-python-Levenshtein>=0.21.0
-schedule>=1.2.0
-dateparser>=1.1.8
-pyautogui>=0.9.54
-paho-mqtt>=1.6.1
+psutil==5.9.8
+pygetwindow==0.0.9
+fuzzywuzzy==0.18.0
+python-Levenshtein==0.25.0
+schedule==1.2.1
+dateparser==1.2.0
+pyautogui==0.9.54
+paho-mqtt==1.6.1
+tqdm==4.66.1
+colorama==0.4.6
+click==8.1.7
 
-# Development
-pytest>=7.4.0
-black>=23.7.0
-flake8>=6.0.0
+# Development & Testing
+pytest==8.0.0
+black==24.1.1
+flake8==7.0.0
+pytest-cov==4.0.0
+pytest-mock==3.12.0
+pytest-asyncio==0.23.4
 
-# Optional dependencies (comment out if not needed)
+# System monitoring
+GPUtil==1.4.0
+cpuinfo==9.0.0
+
+# Additional AI/ML dependencies
+langchain==0.1.4
+openai==1.10.0
+hypothesis==6.98.1
+
+# Optional dependencies for advanced features
 # gym>=0.29.0
-# selenium>=4.11.0
-# webdriver-manager>=4.0.0
 # cryptography>=41.0.0
 
-# Note: Some packages may require system-level dependencies
-# For face-recognition: cmake, dlib
-# For pyaudio: portaudio development headers
-# For opencv: may require additional system libraries
+# Platform-specific notes:
+# Windows: May need Microsoft Visual C++ Build Tools
+# Linux: sudo apt-get install cmake libdlib-dev libopenblas-dev liblapack-dev
+# macOS: brew install cmake dlib
